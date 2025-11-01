@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Microdata Example: Article</title>
+</head>
+
+<body>
+    <article itemscope itemtype="http://schema.org/Article">
+        <header>
+            <h1 itemprop="headline">Exploring the Stars: The Future of Space Travel</h1>
+            <p><time itemprop="datePublished" datetime="2024-05-04">May 4, 2024</time></p>
+            <p>By <span itemprop="author">Alex Johnson</span></p>
+        </header>
+
+        <img src="space-travel.jpg" itemprop="image" alt="A futuristic spaceship">
+
+        <p itemprop="articleBody">As humanity looks towards the stars, the future of space travel seems more exciting
+            than ever. With advancements in technology, what was once science fiction is becoming reality...</p>
+
+        <footer>
+            <p>Categories: <span itemprop="articleSection">Science, Space Exploration</span></p>
+            <p itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+                Published by: <span itemprop="name">AstroMag</span>
+            </p>
+        </footer>
+    </article>
+</body>
+
+</html>
